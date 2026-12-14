@@ -1,11 +1,11 @@
 {
- "kw": 50,
+ "kw": 51,
  "jahr": 2026,
- "stand": "07.12.2026",
+ "stand": "14.12.2026",
  "monat": "Dezember 2026",
- "steuer_items": 16,
+ "steuer_items": 15,
  "ki_items": 7,
- "audio": "audio/KW50-2026.mp3",
- "audio_sek": 82,
- "erstellt": "2026-12-07T06:48"
+ "audio": "audio/KW51-2026.mp3",
+ "audio_sek": 79,
+ "erstellt": "2026-12-14T06:58"
 }
